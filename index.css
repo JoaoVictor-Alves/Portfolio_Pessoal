@@ -1,0 +1,144 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f0f4f8;
+  color: #333333;
+}
+
+header {
+  background-color: #1e3a8a; 
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #ffffff;
+}
+
+header p {
+  margin: 8px 0 20px 0;
+  color: #93c5fd;
+  font-size: 15px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+main {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h2 {
+  color: #1e3a8a;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.lista-projetos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card-projeto {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 260px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card-projeto img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card-conteudo h3 {
+  font-size: 18px;
+  margin: 15px 0 10px 0;
+  color: #1e3a8a;
+}
+
+.card-conteudo p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.card-conteudo a {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.card-conteudo a:hover {
+  background-color: #1d4ed8;
+}
+
+.bloco-sobre {
+  background-color: #ffffff;
+  border-left: 5px solid #2563eb;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.bloco-sobre h2 {
+  text-align: left;
+}
+
+.bloco-sobre h3 {
+  color: #1e3a8a;
+  margin-top: 25px;
+}
+
+.lista-habilidades {
+  list-style-type: square;
+  padding-left: 20px;
+  color: #4b5563;
+}
+
+.lista-habilidades li {
+  margin-bottom: 8px;
+}
+
+footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 65px;
+  font-size: 16px;
+}
+
+footer p {
+  margin: 6px 0;
+  color: #e2e8f0;
+  text-align: center;
+}
